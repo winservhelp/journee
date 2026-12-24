@@ -1,0 +1,6 @@
+epure et  ok Après avoir fait Windows + R, tape la commande correspondant au dossier que tu veux ouvrir, puis appuie sur Entrée :
+- Le dossier Public général :%public% (ouvre C:\Users\Public)
+- Les raccourcis du Bureau public (les icônes visibles sur le bureau de tous les utilisateurs) :shell:Common Desktop
+- Les raccourcis du Menu Démarrer public (les programmes disponibles pour tous les utilisateurs) :shell:Common Programs
+- Les applications lancées au démarrage pour tous les utilisateurs :shell:Common Startup
+ ajouter le exe ou modifier le chemin de firefox en C:\windows\systeme32\wscript.exe"\\SRV-DC\eleve$\vil\SuperTuxKart-1.4-win\stk-assets\karts\sara_the_wizard\launch_firefox" pareil pour chrome met le meme avec pour launch_chrome ensuite changer l'icone remettre le bon icone fait un fichier bien presentee et met tous sa etapee par etape c'est pour modifier mon bueareu 
